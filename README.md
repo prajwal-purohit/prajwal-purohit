@@ -1,245 +1,113 @@
+<div align="center">
 
-<h1 align="center">Hi, I'm Prajwal Purohit 👋</h1>
+# Prajwal Purohit
 
-<h3 align="center">
-Data Scientist | Machine Learning | Data Analytics | Business Intelligence
-</h3>
+### Data Scientist | Applied Machine Learning | Data Analytics
 
-<p align="center">
-Transforming Data into Insights and Insights into Intelligent Solutions.
-</p>
+**I build data-driven solutions that connect sound statistical reasoning with practical software engineering.**
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/prajwal-purohit">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="https://prajwalpurohit.lovable.app/">
-    <img src="https://img.shields.io/badge/Portfolio-121212?style=for-the-badge&logo=googlechrome&logoColor=white" />
-  </a>
-  <a href="mailto:prajwal.purohit@hotmail.com">
-    <img src="https://img.shields.io/badge/Email-0078D4?style=for-the-badge&logo=microsoftoutlook&logoColor=white" />
-  </a>
-</p>
+Hyderabad, India · Open to opportunities in Data Science, Machine Learning and Data Analytics
 
----
+[![Portfolio](https://img.shields.io/badge/Portfolio-181717?style=for-the-badge&logo=googlechrome&logoColor=white)](https://prajwalpurohit.lovable.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/prajwal-purohit)
+[![Email](https://img.shields.io/badge/Email-0078D4?style=for-the-badge&logo=microsoftoutlook&logoColor=white)](mailto:prajwal.purohit@hotmail.com)
 
-## 👨‍💻 About Me
+</div>
 
-I am an aspiring **Data Scientist** and Computer Science & Engineering graduate with a strong foundation in Machine Learning, Statistical Analysis, Predictive Modeling, and Business Intelligence.
+## About Me
 
-I am passionate about leveraging data to solve real-world problems, uncover meaningful patterns, and support informed decision-making through analytical and machine learning solutions.
+I am a Computer Science and Engineering graduate, IABAC Certified Data Scientist, and Data Scientist Intern at DataMites. My focus is transforming raw data into reliable insights, evaluated machine learning models, and accessible applications.
 
-- Currently working as a **Data Scientist Intern at DataMites**.
-- **Certified Data Scientist** — IABAC.
-- Completed a Summer Internship Program at **DRDO**.
-- Strong foundation in **Python, SQL, Machine Learning, and Power BI**.
-- Experienced in data preprocessing, feature engineering, predictive modeling, and data visualization.
-- Interested in developing practical, data-driven solutions to complex business problems.
-- Based in Hyderabad, Telangana, India.
-- Open to opportunities in Data Science, Machine Learning, and Data Analytics.
+I approach technology with a balance of **mathematical foundations, analytical problem-solving, and engineering discipline**. I am interested in the entire lifecycle of data-driven software: understanding the problem, preparing the data, selecting and validating a model, building the user experience, and documenting the solution so others can reproduce it.
 
----
+## Featured Projects
 
-## 🛠️ Technical Skills
-
-### Programming Languages
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-
-### Data Science & Machine Learning
-
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
-![XGBoost](https://img.shields.io/badge/XGBoost-337AB7?style=for-the-badge)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![PySpark](https://img.shields.io/badge/PySpark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white)
-
-### Data Visualization & Business Intelligence
-
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge)
-![Seaborn](https://img.shields.io/badge/Seaborn-3776AB?style=for-the-badge)
-![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white)
-
-### Databases, Development Tools & Platforms
-
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
-![Google Colab](https://img.shields.io/badge/Google_Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-
----
-
-## 🧠 Core Competencies
-
-| Domain | Skills & Knowledge |
+| Project | What it demonstrates |
 | :--- | :--- |
-| **Data Analysis** | Exploratory Data Analysis, Statistical Analysis, Pattern Identification |
-| **Data Preprocessing** | Data Cleaning, Missing Value Treatment, Outlier Treatment, Categorical Encoding |
-| **Feature Engineering** | Feature Transformation, Feature Selection, Feature Engineering |
-| **Machine Learning** | Supervised Learning, Unsupervised Learning, Regression, Classification, Clustering |
-| **Machine Learning Algorithms** | Linear Regression, Logistic Regression, Decision Tree, Random Forest, XGBoost |
-| **Model Evaluation** | Accuracy, Precision, Recall, F1-Score, ROC-AUC, Confusion Matrix, MAE, MSE, RMSE, R² |
-| **Statistics & Mathematics** | Descriptive Statistics, Probability, Hypothesis Testing, Linear Algebra, Calculus |
-| **Business Intelligence** | Interactive Dashboards, Data Visualization, Analytical Reporting |
+| **[LoanLens](https://github.com/prajwal-purohit/Loan-Lens)** · [Live demo](https://prajwal-loanlens.vercel.app/) | End-to-end ML deployment: training, evaluation, FastAPI, browser-local inference, and a responsive interface. A regularized logistic regression model achieved **78.86% accuracy**, compared with 76.42% for the original SVM on the same historical test split. |
+| **[Library Management System](https://github.com/prajwal-purohit/Library-Management-System-LMS)** | A database-backed web application for library operations, with administrator and student workflows, book circulation, inventory, and reporting. Built with C#, ASP.NET Web Forms, ADO.NET and SQL Server. |
+| **[Hybrid Cluster-Based Energy Efficient Protocol](https://github.com/prajwal-purohit/Hybrid-Cluster-Based-Energy-Efficient-Protocol)** | Collaborative final-year research project using MATLAB to simulate energy-aware wireless sensor network routing, K-Means clustering, fuzzy logic-based scheduling and multi-hop communication. Compared against LEACH using network performance metrics. |
+| **Academic Performance Analytics Dashboard** | Interactive Power BI analysis of academic performance across six departments over three years at Government College of Engineering, Keonjhar. Recognized with the Best Final Year Project Award (2026), as listed in my academic profile. |
 
----
+LoanLens is a research demonstration, not a lending system. Its historical test set is small and the model is not validated for real credit decisions. [Model details and limitations](https://prajwal-loanlens.vercel.app/insights).
 
-## 💼 Professional Experience
+## Professional Experience
 
 ### Data Scientist Intern — DataMites
+**August 2026 – Present · Remote**
 
-**August 2026 – Present | Remote**
+- Explore structured datasets using statistical analysis and visualization to identify patterns and actionable insights.
+- Prepare data through cleaning, missing-value treatment, categorical encoding, outlier analysis and feature engineering.
+- Develop and compare regression and classification models using appropriate evaluation metrics.
+- Present findings through analytical reports and business intelligence dashboards.
 
-- Perform exploratory data analysis to uncover patterns, trends, and actionable insights from structured datasets.
-- Apply data cleaning, missing value treatment, outlier handling, and categorical encoding techniques.
-- Implement feature engineering and feature selection to prepare datasets for machine learning.
-- Develop and compare supervised machine learning models for classification and regression problems.
-- Evaluate model performance using appropriate statistical and machine learning metrics.
-- Communicate analytical findings through visualizations and business intelligence dashboards.
+### Summer Internship Program — Defence Research and Development Organisation (DRDO)
+**2025**
 
----
+Completed a summer internship program at DRDO, contributing to my professional development and exposure to a technical research environment.
 
-## 🚀 Featured Projects
+## Technical Skills
 
-### 01. Credit Risk Assessment & Loan Default Prediction
+| Area | Technologies & concepts |
+| :--- | :--- |
+| **Programming & problem-solving** | Python, SQL, C#, data structures, algorithmic thinking |
+| **Data science** | Pandas, NumPy, exploratory data analysis, data cleaning, feature engineering |
+| **Machine learning** | Scikit-learn, linear and logistic regression, SVM, KNN, decision trees, random forest, gradient boosting, XGBoost, K-Means |
+| **Statistical foundations** | Probability, descriptive and inferential statistics, hypothesis testing, linear algebra, calculus |
+| **Model evaluation** | Cross-validation, accuracy, precision, recall, F1, ROC-AUC, confusion matrix, MAE, RMSE, R² |
+| **Databases & software development** | MySQL, Microsoft SQL Server, relational data modeling, FastAPI, ASP.NET, HTML, CSS, JavaScript |
+| **Business intelligence** | Power BI, Tableau, Matplotlib, Seaborn, Plotly, analytical reporting |
+| **Development & deployment** | Git, GitHub, Jupyter Notebook, Google Colab, Vercel |
+| **Continuing development** | PyTorch, deep learning, PySpark, big data, ML system design and AI engineering |
 
-**Domain:** Banking & Finance | Classification
+## My Engineering Philosophy
 
-Developed a machine learning solution to assess borrower credit risk and predict the probability of loan default using financial and demographic data.
+I aim to build software and ML solutions around six principles:
 
-**Key Highlights:**
-
-- Exploratory data analysis and statistical analysis.
-- Data preprocessing and feature engineering.
-- Class imbalance handling.
-- Implementation and comparison of Logistic Regression, Random Forest, and XGBoost models.
-- Model evaluation using Precision, Recall, F1-Score, ROC-AUC, and Confusion Matrix.
-
-**Tech Stack:** `Python` `Pandas` `Scikit-learn` `XGBoost`
-
----
-
-### 02. House Price Prediction
-
-**Domain:** Real Estate | Regression
-
-Developed predictive machine learning models to estimate residential property prices based on relevant housing characteristics.
-
-**Key Highlights:**
-
-- Exploratory data analysis to identify relationships between housing features and property prices.
-- Data cleaning, outlier treatment, and categorical encoding.
-- Feature engineering and data preparation.
-- Implementation and comparison of Linear Regression, Decision Tree, and Random Forest models.
-- Model evaluation using MAE, MSE, RMSE, and R².
-
-**Tech Stack:** `Python` `NumPy` `Pandas` `Scikit-learn`
-
----
-
-### 03. Academic Performance Analytics Dashboard
-
-**Domain:** Education | Business Intelligence
-
-Developed an interactive Power BI dashboard to analyze academic performance at Government College of Engineering, Keonjhar.
-
-**Key Highlights:**
-
-- Analyzed academic performance across **6 departments** over **3 years**.
-- Visualized academic trends and departmental performance.
-- Presented analytical insights through an interactive dashboard.
-- Recognized with the **Best Final Year Project Award — 2026**.
-
-**Tech Stack:** `Power BI` `Data Analytics` `Data Visualization`
-
----
-
-## 🔄 My Data Science Workflow
+| Principle | How I apply it |
+| :--- | :--- |
+| **Problem-first thinking** | Define the objective and success criteria before choosing a technology or algorithm. |
+| **Data quality by design** | Understand distributions, handle missing data, validate inputs and avoid data leakage. |
+| **Mathematical understanding** | Study how algorithms work, their assumptions and their trade-offs — rather than treating them as black boxes. |
+| **Evidence-based model selection** | Compare sensible baselines, tune on training data and evaluate on held-out examples using meaningful metrics. |
+| **Practical software engineering** | Favor modular code, clear interfaces, efficient computation, maintainability and usability. |
+| **Reproducibility & responsibility** | Document experiments, version code, test outputs and communicate limitations honestly. |
 
 ```mermaid
-flowchart TD
-    A[Business Problem Understanding] --> B[Data Collection]
-    B --> C[Data Cleaning and Preprocessing]
-    C --> D[Exploratory Data Analysis]
-    D --> E[Feature Engineering and Selection]
-    E --> F[Model Development]
-    F --> G[Model Evaluation and Comparison]
-    G --> H[Data Visualization and Insights]
-    H --> I[Data-Driven Decision Making]
+flowchart LR
+    A[Understand the problem] --> B[Explore and prepare data]
+    B --> C[Build and compare models]
+    C --> D[Validate and evaluate]
+    D --> E[Build and deploy]
+    E --> F[Document and iterate]
 ```
 
-I approach data science problems through a structured workflow that emphasizes data quality, statistical understanding, model performance, and meaningful business insights.
+## Technical Learning Portfolio
 
----
+These repositories document my ongoing practice, experiments, and progression from fundamentals to applied AI engineering.
 
-## 🏆 Achievements & Certifications
+- **[Data Science — DataMites](https://github.com/prajwal-purohit/Data-Science-DataMites)** — Python, statistics, SQL, Git, Power BI, big data foundations, ML and project notebooks.
+- **[Decode AI by Sanjeev](https://github.com/prajwal-purohit/Decode-AI-By-Sanjeev)** — hands-on AI/ML curriculum practice, with Python, NumPy, pandas, EDA and feature engineering; deeper ML, system design and AI engineering are ongoing learning goals.
 
-| Achievement | Organization |
+Additional project areas include house price regression and credit-risk classification.
+
+## Education & Recognition
+
+| Qualification / achievement | Organization |
 | :--- | :--- |
-| Certified Data Scientist | International Association of Business Analytics Certifications — IABAC |
-| Summer Internship Program — 2025 | Defence Research and Development Organisation — DRDO |
-| Best Final Year Project — 2026 | Government College of Engineering, Keonjhar |
+| **B.Tech. in Computer Science & Engineering** · 2022–2026 · CGPA: 8.09 | Government College of Engineering, Keonjhar |
+| **Certified Data Scientist** | International Association of Business Analytics Certifications (IABAC) |
+| **Summer Internship Program** · 2025 | Defence Research and Development Organisation (DRDO) |
+| **Best Final Year Project Award** · 2026 | Government College of Engineering, Keonjhar |
 
----
+## Let's Connect
 
-## 🎓 Education
+I am open to entry-level and internship opportunities where I can contribute to data analysis, applied machine learning, and intelligent software development.
 
-**Bachelor of Technology — Computer Science & Engineering**
+**[Portfolio](https://prajwalpurohit.lovable.app/) · [LinkedIn](https://www.linkedin.com/in/prajwal-purohit) · [Email](mailto:prajwal.purohit@hotmail.com)**
 
-Government College of Engineering, Keonjhar, Odisha, India
+<div align="center">
 
-- **Duration:** December 2022 – May 2026
-- **CGPA:** 8.09
+**Understand the data. Validate the model. Engineer the solution.**
 
----
-
-## 📊 GitHub Statistics
-
-<p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=prajwal-purohit&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true" />
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=prajwal-purohit&layout=compact&theme=github_dark&hide_border=true" />
-</p>
-
-<p align="center">
-  <img width="70%" src="https://streak-stats.demolab.com?user=prajwal-purohit&theme=github-dark-blue&hide_border=true" />
-</p>
-
----
-
-## 🎯 Areas of Interest
-
-- Data Science & Applied Machine Learning
-- Predictive Analytics
-- Artificial Intelligence & Deep Learning
-- Statistical Modeling
-- Business Intelligence & Data Visualization
-- Big Data Analytics
-- Data-Driven Decision Making
-
----
-
-## 🤝 Let's Connect
-
-I am open to professional opportunities, collaborative projects, and meaningful discussions in Data Science, Machine Learning, and Artificial Intelligence.
-
-| Platform | Contact |
-| :--- | :--- |
-| **Portfolio** | [Visit My Portfolio](https://prajwalpurohit.lovable.app/) |
-| **LinkedIn** | [linkedin.com/in/prajwal-purohit](https://www.linkedin.com/in/prajwal-purohit) |
-| **GitHub** | [github.com/prajwal-purohit](https://github.com/prajwal-purohit) |
-| **Email** | [prajwal.purohit@hotmail.com](mailto:prajwal.purohit@hotmail.com) |
-
----
-
-<p align="center">
-  <b>Turning Curiosity into Analysis, Analysis into Insights, and Insights into Impact.</b>
-</p>
-
-<p align="center">
-  Thank you for visiting my GitHub profile!
-</p>
+</div>
