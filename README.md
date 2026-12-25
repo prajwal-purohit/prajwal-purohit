@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/football.svg" width="100%" alt="Prajwal in a blue Real Madrid kit juggling a football with alternating feet, then volleying it into the goal" />
+  <img src="assets/football.svg" width="100%" alt="Prajwal scores with a direct kick and performs the SIUUU celebration, showing PRAJWAL and number 7 on the back of his blue Real Madrid jersey" />
 </p>
 
 ## About me
