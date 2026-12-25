@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/anime-portrait.svg" width="100%" alt="Smiling anime portrait drawn with animated white dots on black" />
+  <img src="assets/keepy-ups.svg" width="100%" alt="Animated anime portrait of Prajwal in a blue kit juggling a football on a sunny pitch" />
 </p>
 
 ## About me
