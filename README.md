@@ -15,18 +15,3 @@ I explored a similar problem in [Attrition Studio](https://github.com/prajwal-pu
 For **house price prediction**, I studied how property features related to sale prices and compared linear regression, decision trees and random forests. I used mean absolute error to express prediction errors in price terms and root mean squared error to see how strongly large errors affected performance.
 
 I also use **Power BI** to communicate findings. My academic performance dashboard covered six departments across three years and received my college’s Best Final Year Project award in 2026. I hold the Certified Data Scientist credential from IABAC.
-
-## GitHub activity
-
-[![Public GitHub activity, including contributions over the past year, pull requests, forks and stars received, and repositories starred](assets/activity.svg)](https://github.com/prajwal-purohit?tab=overview#js-contribution-activity-description)
-
-[Repositories](https://github.com/prajwal-purohit?tab=repositories) · [Starred repositories](https://github.com/prajwal-purohit?tab=stars) · [Pull requests](https://github.com/search?q=is%3Apr+author%3Aprajwal-purohit&type=pullrequests) · [Contribution activity](https://github.com/prajwal-purohit#js-contribution-activity)
-
-<details>
-<summary>References</summary>
-
-**My notebooks** · [LoanLens model comparison](https://github.com/prajwal-purohit/Loan-Lens/blob/main/source/LoanLens_Logistic_Regression.ipynb) · [Random forest classification](https://github.com/prajwal-purohit/HR-Attrition-RF/blob/main/notebooks/DS6_RandomForest_Tree.ipynb) · [Linear regression](https://github.com/prajwal-purohit/Data-Science-DataMites/blob/main/Projects/Linear-Regression.ipynb)
-
-**Profile layout inspiration** · [Hiring Without Whiteboards](https://github.com/poteto/hiring-without-whiteboards) · [React](https://github.com/react/react) · [React documentation](https://github.com/reactjs/react.dev) · [React Native](https://github.com/react/react-native) · [Cursor plugins](https://github.com/cursor/plugins)
-
-</details>
