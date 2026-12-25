@@ -16,19 +16,6 @@ For **house price prediction**, I studied how property features related to sale 
 
 I also use **Power BI** to communicate findings. My academic performance dashboard covered six departments across three years and received my college’s Best Final Year Project award in 2026. I hold the Certified Data Scientist credential from IABAC.
 
-## Selected work
-
-<table>
-<tr>
-<td width="50%" valign="top"><strong><a href="https://github.com/prajwal-purohit/Loan-Lens">LoanLens</a></strong><br>Compare five classifiers on historical loan approvals using stratified cross-validation.</td>
-<td width="50%" valign="top"><strong><a href="https://github.com/prajwal-purohit/HR-Attrition-RF">Attrition Studio</a></strong><br>Explore a random forest’s predictions, feature importance and confusion matrix.</td>
-</tr>
-<tr>
-<td width="50%" valign="top"><strong><a href="https://github.com/prajwal-purohit/Data-Science-DataMites">Data science notebooks</a></strong><br>Explore SQL queries, statistical analysis, regression and K-means clustering.</td>
-<td width="50%" valign="top"><strong><a href="https://github.com/prajwal-purohit/Decode-AI-By-Sanjeev/blob/main/4.%20EDA%20%26%20Feature%20Engineering%20-%20Basic%20to%20Advanced/6.02%20EDA%20in%20Seaborn/6.02_Code_EDA_Housing_Dataset.ipynb">Housing data analysis</a></strong><br>Examine housing features and their relationship to sale prices using Seaborn.</td>
-</tr>
-</table>
-
 ## GitHub activity
 
 [![Public GitHub activity, including contributions over the past year, pull requests, forks and stars received, and repositories starred](assets/activity.svg)](https://github.com/prajwal-purohit?tab=overview#js-contribution-activity-description)
