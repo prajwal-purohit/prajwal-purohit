@@ -1,31 +1,45 @@
 <p align="center">
-  <img src="assets/portrait.svg" width="100%" alt="Animated portrait in white dots on a black background" />
+  <img src="assets/portrait.svg" width="100%" alt="Smiling anime portrait drawn with animated white dots on black" />
 </p>
 
-## Machine learning and data science
+## About me
 
-I use **Python, SQL and statistics** to explore datasets, build predictive models and understand where their predictions go wrong. My work spans regression, classification and clustering. When I evaluate a model, I pay particular attention to the cases it misses and whether a simpler approach would perform just as well.
+I’m a Data Scientist Intern at **DataMites**. I earned my B.Tech in Computer Science and Engineering from Government College of Engineering, Keonjhar. I work with **Python, SQL and scikit-learn** to explore structured data and build predictive models. I’m especially interested in how two models with similar accuracy can make very different mistakes.
 
-### Exploring and preparing data
+At DataMites, I clean datasets, investigate missing values and examine how features relate to the outcome I want to predict. I use pandas and NumPy to transform data, then plot distributions and relationships with Matplotlib and Seaborn. Before training a model, I check for outliers, encode categorical variables and select features that carry useful information.
 
-I start by checking what each row represents, how the target is defined and which features would be available at prediction time. In **MySQL**, I group records and calculate counts, averages and totals to compare segments. In **pandas and NumPy**, I inspect data types, missing values and category frequencies. I look for identifiers and constant columns that add little information to a model.
+For my **credit risk project**, I compared logistic regression, random forests and XGBoost to predict loan defaults. Because the classes were imbalanced, I examined precision, recall and F1 scores alongside ROC AUC. I used the confusion matrix to count how often each model missed a default or incorrectly flagged a borrower who repaid the loan.
 
-I use **Seaborn and Matplotlib** to examine distributions and relationships between variables. In my [sales regression analysis](https://github.com/prajwal-purohit/Data-Science-DataMites/blob/main/Projects/Linear-Regression.ipynb), I used box plots and the interquartile range to flag unusual advertising budgets. I then fitted a multiple linear regression model to estimate sales from spending on television, radio and newspapers. I used mean absolute error to describe the average size of a prediction error in sales units and root mean squared error to see how strongly large misses affected the result.
+I explored a similar problem in [Attrition Studio](https://github.com/prajwal-purohit/HR-Attrition-RF). My random forest achieved 87.07% accuracy but identified only 2 of the 39 employees who left. A simple baseline that predicted everyone would stay scored 86.73%. That comparison showed me why recall matters when the outcome of interest is rare.
 
-### Training and comparing models
+For **house price prediction**, I studied how property features related to sale prices and compared linear regression, decision trees and random forests. I used mean absolute error to express prediction errors in price terms and root mean squared error to see how strongly large errors affected performance.
 
-In [LoanLens](https://github.com/prajwal-purohit/Loan-Lens), I built a **scikit-learn pipeline** that handles numerical and categorical features separately. I filled missing numerical values with medians and standardized the features. For categorical variables, I filled gaps with the most frequent value and applied one-hot encoding. I fitted these steps within each training fold so that validation records could not influence the preprocessing.
+I also use **Power BI** to communicate findings. My academic performance dashboard covered six departments across three years and received my college’s Best Final Year Project award in 2026. I hold the Certified Data Scientist credential from IABAC.
 
-I used stratified five-fold cross-validation to compare logistic regression, support vector machines, decision trees, random forests and gradient boosting. I tuned each model with grid search and selected regularized logistic regression. On the same 123 historical test records, it classified 97 correctly, compared with 94 for the original support vector machine. Because I had used that test set before, I treat the result as a comparison on familiar data. I would need fresh records to estimate how well the model generalizes.
+## Selected work
 
-### Evaluating predictions and finding patterns
-
-In [Attrition Studio](https://github.com/prajwal-purohit/HR-Attrition-RF), I checked a saved random forest against a baseline that predicted every employee would stay. The model achieved **87.07% accuracy**, barely above the baseline of 86.73%. The confusion matrix showed why the accuracy was misleading. The model identified only **2 of 39** employees who left. For this problem, I look at recall to measure how many departures the model catches and precision to see how often a predicted departure is correct.
-
-I also check that saved models reproduce the results in my notebooks. When the original notebook and the saved random forest produced different predictions, I reran the evaluation with the saved preprocessor and model on the same split. I documented both results so readers can see exactly which figures describe the saved model.
-
-For unsupervised learning, I applied [K-means clustering](https://github.com/prajwal-purohit/Data-Science-DataMites/blob/main/8.%20Machine%20Learning%20Expert/k%20-%20means%20clustering.ipynb) to iris measurements without using species labels. I compared cluster centers and plotted how the total distance from observations to their nearest centers changed as I added clusters. I then used the silhouette score to assess how clearly the three groups separated.
+<table>
+<tr>
+<td width="50%" valign="top"><strong><a href="https://github.com/prajwal-purohit/Loan-Lens">LoanLens</a></strong><br>Compare five classifiers on historical loan approvals using stratified cross-validation.</td>
+<td width="50%" valign="top"><strong><a href="https://github.com/prajwal-purohit/HR-Attrition-RF">Attrition Studio</a></strong><br>Explore a random forest’s predictions, feature importance and confusion matrix.</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><strong><a href="https://github.com/prajwal-purohit/Data-Science-DataMites">Data science notebooks</a></strong><br>Explore SQL queries, statistical analysis, regression and K-means clustering.</td>
+<td width="50%" valign="top"><strong><a href="https://github.com/prajwal-purohit/Decode-AI-By-Sanjeev/blob/main/4.%20EDA%20%26%20Feature%20Engineering%20-%20Basic%20to%20Advanced/6.02%20EDA%20in%20Seaborn/6.02_Code_EDA_Housing_Dataset.ipynb">Housing data analysis</a></strong><br>Examine housing features and their relationship to sale prices using Seaborn.</td>
+</tr>
+</table>
 
 ## GitHub activity
 
-[![Public GitHub activity, including contributions over the past year, pull requests, forks and stars received, and repositories starred](assets/activity.svg)](https://github.com/prajwal-purohit?tab=overview)
+[![Public GitHub activity, including contributions over the past year, pull requests, forks and stars received, and repositories starred](assets/activity.svg)](https://github.com/prajwal-purohit?tab=overview#js-contribution-activity-description)
+
+[Repositories](https://github.com/prajwal-purohit?tab=repositories) · [Starred repositories](https://github.com/prajwal-purohit?tab=stars) · [Pull requests](https://github.com/search?q=is%3Apr+author%3Aprajwal-purohit&type=pullrequests) · [Contribution activity](https://github.com/prajwal-purohit#js-contribution-activity)
+
+<details>
+<summary>References</summary>
+
+**My notebooks** · [LoanLens model comparison](https://github.com/prajwal-purohit/Loan-Lens/blob/main/source/LoanLens_Logistic_Regression.ipynb) · [Random forest classification](https://github.com/prajwal-purohit/HR-Attrition-RF/blob/main/notebooks/DS6_RandomForest_Tree.ipynb) · [Linear regression](https://github.com/prajwal-purohit/Data-Science-DataMites/blob/main/Projects/Linear-Regression.ipynb)
+
+**Profile layout inspiration** · [Hiring Without Whiteboards](https://github.com/poteto/hiring-without-whiteboards) · [React](https://github.com/react/react) · [React documentation](https://github.com/reactjs/react.dev) · [React Native](https://github.com/react/react-native) · [Cursor plugins](https://github.com/cursor/plugins)
+
+</details>
