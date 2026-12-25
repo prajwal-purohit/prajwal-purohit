@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/keepy-ups.svg" width="100%" alt="Animated anime portrait of Prajwal in a blue kit juggling a football on a sunny pitch" />
+  <img src="assets/football.svg" width="100%" alt="Prajwal in a blue Real Madrid kit juggling a football with alternating feet, then volleying it into the goal" />
 </p>
 
 ## About me
