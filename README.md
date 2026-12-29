@@ -2,16 +2,42 @@
   <img src="assets/football.svg" width="100%" alt="Prajwal scores with his right foot, then jumps and turns for the SIUUU celebration as the camera zooms in on Prajwal and number 7 on his Real Madrid jersey" />
 </p>
 
+# Prajwal Purohit
+
+**Data Science Apprentice at DataMites | B.Tech in Computer Science and Engineering**
+
+[Professional Portfolio](https://prajwalpurohit.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/prajwal-purohit/)
+
 ## About me
 
-I’m a Data Scientist Intern at **DataMites**. I earned my B.Tech in Computer Science and Engineering from Government College of Engineering, Keonjhar. I work with **Python, SQL and scikit-learn** to explore structured data and build predictive models. I’m especially interested in how two models with similar accuracy can make very different mistakes.
+I work with Python, SQL and scikit-learn to explore structured data, prepare features and build predictive models. I am particularly interested in how models with similar accuracy can make very different mistakes, especially when the outcome of interest is rare.
 
-At DataMites, I clean datasets, investigate missing values and examine how features relate to the outcome I want to predict. I use pandas and NumPy to transform data, then plot distributions and relationships with Matplotlib and Seaborn. Before training a model, I check for outliers, encode categorical variables and select features that carry useful information.
+At DataMites, I practise data cleaning, exploratory data analysis, missing-value treatment, categorical encoding, feature engineering and model evaluation. I earned my B.Tech from Government College of Engineering, Keonjhar, and completed a summer vocational training programme at DRDO, Integrated Test Range, Chandipur.
 
-For my **credit risk project**, I compared logistic regression, random forests and XGBoost to predict loan defaults. Because the classes were imbalanced, I examined precision, recall and F1 scores alongside ROC AUC. I used the confusion matrix to count how often each model missed a default or incorrectly flagged a borrower who repaid the loan.
+## Featured projects
 
-I explored a similar problem in [Attrition Studio](https://github.com/prajwal-purohit/HR-Attrition-RF). My random forest achieved 87.07% accuracy but identified only 2 of the 39 employees who left. A simple baseline that predicted everyone would stay scored 86.73%. That comparison showed me why recall matters when the outcome of interest is rare.
+| Project | Focus | Source | Live |
+| --- | --- | --- | --- |
+| **HR Attrition** | Compare Random Forest and Gradient Boosting models, including recall and confusion matrices | [GitHub](https://github.com/prajwal-purohit/HR-Attrition) | [Dashboard](https://prajwal-hr-attrition.vercel.app/) |
+| **LoanLens** | Loan prediction and classification model evaluation | [GitHub](https://github.com/prajwal-purohit/Loan-Lens) | [Dashboard](https://prajwal-loanlens.vercel.app/) |
+| **Sales Predictor** | Advertising data analysis and sales regression | [GitHub](https://github.com/prajwal-purohit/Sales-Predictor) | [Dashboard](https://prajwal-sales-predictor.vercel.app/) |
 
-For **house price prediction**, I studied how property features related to sale prices and compared linear regression, decision trees and random forests. I used mean absolute error to express prediction errors in price terms and root mean squared error to see how strongly large errors affected performance.
+In HR Attrition, Random Forest achieved 87.07% holdout accuracy but only identified 2 of 39 employees who left. The Gradient Boosting comparison improved attrition-class recall to 23.08%, while the majority-class baseline reached 86.73% overall accuracy. These results highlight why accuracy alone is not enough for imbalanced classification.
 
-I also use **Power BI** to communicate findings. My academic performance dashboard covered six departments across three years and received my college’s Best Final Year Project award in 2026. I hold the Certified Data Scientist credential from IABAC.
+## Technical focus
+
+- **Programming and data:** Python, SQL, pandas and NumPy
+- **Machine learning:** scikit-learn, regression, classification, clustering, cross-validation and model evaluation
+- **Visualisation:** Matplotlib and Seaborn
+- **Tools:** Jupyter Notebook, MySQL, Git and GitHub
+
+## Learning portfolio
+
+- [Data Science — DataMites](https://github.com/prajwal-purohit/Data-Science-DataMites): hands-on statistics, SQL, EDA and machine-learning notebooks.
+- [Decode AI by Sanjeev](https://github.com/prajwal-purohit/Decode-AI-By-Sanjeev): personal Python study notes and course reference material.
+
+## Training
+
+- Certified Data Scientist (CDS) — Course Completion, DataMites
+- One-Month Summer Internship Program, DRDO Integrated Test Range, Chandipur
+- PCAP: Programming Essentials in Python, Cisco Networking Academy / OpenEDG Python Institute
